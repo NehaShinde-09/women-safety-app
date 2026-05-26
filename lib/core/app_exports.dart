@@ -1,0 +1,1 @@
+export 'package:women_safety/core/utils/colors.dart';

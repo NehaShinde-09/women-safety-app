@@ -1,0 +1,106 @@
+name: women_safety
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.2 <4.0.0'
+  
+
+#--------------- Packages ---------------#
+dependencies:
+  flutter:
+    sdk: flutter
+
+  
+  # utility packages
+  intl: ^0.20.2
+  flutter_native_splash: ^2.4.0
+
+  # icons
+  iconsax: ^0.0.8
+  cupertino_icons: ^1.0.6
+
+  # state management
+  get: ^4.7.2
+
+  # product specific 
+
+  line_awesome_flutter: ^3.0.1
+  url_launcher: ^6.3.1
+  fluttertoast: ^8.0.9
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.2.0
+  cloud_firestore: ^5.4.0
+  audioplayers: ^6.4.0
+  geolocator: ^12.0.0
+  geocoding: ^3.0.0
+  flutter_phone_direct_caller: ^2.2.1
+  permission_handler: ^11.3.1
+#  background_sms: ^0.0.4
+  telephony: ^0.2.0
+  flutter_contacts: ^1.1.9+2
+
+
+#--------------- Packages End ---------------#
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+
+#--------------- Local asstes ---------------#
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+    - assets/logos/
+    - assets/images/illustrations/
+    - assets/ringtone.mp3
+
+#--------------- local fonts ---------------
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 800
+
+
+
+
+
+
+# - family: Roboto
+#       fonts:
+#         - asset: assets/fonts/RobotoMedium.ttf
+#           weight: 500
+#         - asset: assets/fonts/RobotoRegular.ttf
+#           weight: 400
+#     - family: Inter
+#       fonts:
+#         - asset: assets/fonts/InterRegular.ttf
+#           weight: 400
+#     - family: Poppins
+#       fonts:
+#         - asset: assets/fonts/PoppinsSemiBold.ttf
+#           weight: 600
+#     - family: Manrope
+#       fonts:
+#         - asset: assets/fonts/ManropeSemiBold.ttf
+#           weight: 600
